@@ -586,5 +586,55 @@
         "description": "Ex.: de satisfação, clientes ativos, nota no G2"
       }
     ]
+  },
+  {
+    "id": "article-hero",
+    "fields": [
+      {
+        "component": "reference",
+        "valueType": "string",
+        "name": "image",
+        "label": "Imagem de Capa",
+        "multi": false
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "category",
+        "label": "Categoria / Tag",
+        "value": "Origem"
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "title",
+        "label": "Título do Artigo"
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "date",
+        "label": "Data de Publicação"
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "readTime",
+        "label": "Tempo de Leitura"
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "backLink",
+        "label": "Link Voltar",
+        "value": "/hub"
+      },
+      {
+        "component": "text",
+        "valueType": "string",
+        "name": "excerpt",
+        "label": "Resumo / Lead"
+      }
+    ]
   }
 ]
