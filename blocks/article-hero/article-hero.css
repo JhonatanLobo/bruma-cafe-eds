@@ -1,0 +1,162 @@
+.article-hero-wrapper {
+  width: 100%;
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+.article-hero {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.bruma-article-hero-container {
+  width: 100%;
+}
+
+.bruma-article-hero-cover {
+  position: relative;
+  height: 60vh;
+  min-height: 360px;
+  max-height: 560px;
+  background-color: var(--bruma-color-grain, #2E1F1A);
+  overflow: hidden;
+}
+
+.bruma-article-hero-cover picture,
+.bruma-article-hero-cover .bruma-article-hero-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.bruma-article-hero-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.75;
+  display: block;
+}
+
+.bruma-article-hero-placeholder {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--bruma-color-grain, #2E1F1A);
+  opacity: 0.5;
+}
+
+.bruma-article-hero-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(46, 31, 26, 0.88) 30%, rgba(46, 31, 26, 0.15) 100%);
+  pointer-events: none;
+}
+
+.bruma-article-hero-content-wrapper {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 48px 24px;
+}
+
+.bruma-article-hero-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.bruma-article-hero-category {
+  display: inline-block;
+  background: rgba(63, 93, 69, 0.85);
+  color: var(--bruma-color-white, #FFFFFF);
+  font-family: var(--bruma-font-sans, "Inter", system-ui, sans-serif);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.bruma-article-hero-title {
+  font-family: var(--bruma-font-serif, "Fraunces", Georgia, serif);
+  font-weight: 600;
+  font-size: clamp(24px, 4vw, 44px);
+  color: var(--bruma-color-cream, #F5EFE7);
+  line-height: 1.2;
+  margin: 0;
+}
+
+.bruma-article-hero-body-intro {
+  padding: 56px 24px 0;
+  max-width: 748px;
+  margin: 0 auto;
+}
+
+.bruma-article-hero-meta-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 48px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--bruma-color-border, #E3DCD2);
+  flex-wrap: wrap;
+}
+
+.bruma-article-hero-meta-bar .separator {
+  color: var(--bruma-color-border, #E3DCD2);
+}
+
+.bruma-article-hero-date {
+  font-family: var(--bruma-font-sans, "Inter", system-ui, sans-serif);
+  font-size: 13px;
+  color: var(--bruma-color-fog, #6B6560);
+}
+
+.bruma-article-hero-read-time {
+  background: rgba(107, 101, 96, 0.1);
+  color: var(--bruma-color-fog, #6B6560);
+  font-family: var(--bruma-font-sans, "Inter", system-ui, sans-serif);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+}
+
+.bruma-article-hero-back-link {
+  margin-left: auto;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: var(--bruma-font-sans, "Inter", system-ui, sans-serif);
+  font-size: 13px;
+  color: var(--bruma-color-fog, #6B6560);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.bruma-article-hero-back-link:hover {
+  color: var(--bruma-color-roast, #B4552D);
+}
+
+.bruma-article-hero-excerpt {
+  font-family: var(--bruma-font-serif, "Fraunces", Georgia, serif);
+  font-weight: 500;
+  font-size: 20px;
+  color: var(--bruma-color-grain, #2E1F1A);
+  line-height: 1.65;
+  margin-bottom: 40px;
+  font-style: italic;
+}
